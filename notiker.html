@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Ride to Wonder</title>
+<p><a id="back" href="ridetowonder://localhost">Return to Ride to Wonder</a></p>
+<script>
+// Notiker 로그인에서 받은 답을 앱으로 넘기기만 한다. 아무것도 저장하지 않는다.
+const back = document.getElementById("back");
+back.href = "ridetowonder://localhost" + location.search;
+location.replace(back.href);
+</script>
+</html>
